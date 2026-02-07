@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+}
+
+/* HEADER */
+.header {
+  background: #1e293b;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  position: relative;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+.menu-icon {
+  font-size: 26px;
+  cursor: pointer;
+  display: block;
+}
+
+.nav {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 100%;
+  background: #1e293b;
+  display: none;
+  flex-direction: column;
+  text-align: center;
+}
+
+.nav a {
+  color: white;
+  padding: 12px;
+  text-decoration: none;
+  border-top: 1px solid #334155;
+}
+
+#menu-toggle:checked + .menu-icon + .nav {
+  display: flex;
+}
+
+.btn-nav {
+  background: #f97316;
+  margin: 10px;
+  border-radius: 5px;
+}
+
+/* HERO */
+.hero {
+  padding: 60px 20px;
+  text-align: center;
+  background: #e2e8f0;
+}
+
+.hero h1 {
+  font-size: 28px;
+}
+
+.hero p {
+  margin: 15px 0;
+}
+
+.hero-btn button {
+  margin: 8px 5px;
+}
+
+/* BUTTONS */
+.btn {
+  background: #f97316;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #f97316;
+  color: #f97316;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* SECTIONS */
+.section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.light {
+  background: #f1f5f9;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* CTA */
+.cta {
+  background: #1e293b;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* FOOTER */
+.footer {
+  background: #0f172a;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* TABLET */
+@media (min-width: 768px) {
+  .menu-icon {
+    display: none;
+  }
+
+  .nav {
+    position: static;
+    display: flex;
+    flex-direction: row;
+    width: auto;
+  }
+
+  .nav a {
+    border: none;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+}
+
+/* DESKTOP */
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .hero {
+    padding: 100px 20px;
+  }
+}
